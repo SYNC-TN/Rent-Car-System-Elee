@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Departments Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" onclick="previousSlide()">&#8249;</button>
+            <div class="slide-counter">
+                <span id="current-slide">1</span> / <span id="total-slides">12</span>
+            </div>
+            <button class="nav-btn next-btn" onclick="nextSlide()">&#8250;</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress"></div>
+        </div>
+
+        <!-- Slide 1: Introduction -->
+        <div class="slide active" data-slide="1">
+            <div class="intro-slide">
+                <div class="mascot-container">
+                    <div class="mascot">🚀</div>
+                </div>
+                <h1 class="club-title animate-fade-in">Welcome to Our Club</h1>
+                <p class="club-subtitle animate-fade-in-delay">Where Innovation Meets Collaboration</p>
+                <div class="mission-box animate-slide-up">
+                    <p class="mission-text">
+                        Empowering students to grow, innovate, and lead through 
+                        collaborative projects and meaningful experiences
+                    </p>
+                </div>
+                <div class="intro-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Active Members</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Events Yearly</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label">Departments</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: President -->
+        <div class="slide" data-slide="2">
+            <div class="department-slide">
+                <div class="dept-icon">👑</div>
+                <h2 class="dept-title">President</h2>
+                <p class="dept-tagline">"Leading with Vision, Inspiring with Action"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Strategic planning and vision setting</li>
+                            <li>Representing the club at official events</li>
+                            <li>Coordinating between all departments</li>
+                            <li>Making executive decisions for club growth</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🏆</span>
+                            <span>Increased membership by 40% this year</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🤝</span>
+                            <span>Established 5 new partnerships</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎯</span>
+                            <span>Launched 3 major initiatives</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> Our president once organized a 24-hour hackathon that attracted 100+ participants!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Vice President -->
+        <div class="slide" data-slide="3">
+            <div class="department-slide">
+                <div class="dept-icon">⚡</div>
+                <h2 class="dept-title">Vice President</h2>
+                <p class="dept-tagline">"The Right Hand of Excellence"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Supporting presidential initiatives</li>
+                            <li>Managing day-to-day operations</li>
+                            <li>Stepping in during president's absence</li>
+                            <li>Overseeing project implementation</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">📊</span>
+                            <span>Streamlined operational processes</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">💡</span>
+                            <span>Implemented new project tracking system</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎪</span>
+                            <span>Coordinated 15+ successful events</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> The VP is known for their legendary multitasking skills - juggling 5 projects at once!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: HR Department -->
+        <div class="slide" data-slide="4">
+            <div class="department-slide">
+                <div class="dept-icon">👥</div>
+                <h2 class="dept-title">Human Resources</h2>
+                <p class="dept-tagline">"Building Teams, Creating Family"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Recruiting and onboarding new members</li>
+                            <li>Managing member relations and welfare</li>
+                            <li>Organizing team-building activities</li>
+                            <li>Handling conflict resolution</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎓</span>
+                            <span>Onboarded 50+ new members this year</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎉</span>
+                            <span>Organized 10 team-building events</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">📈</span>
+                            <span>95% member satisfaction rate</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> HR hosts the most popular club event - the annual pizza party that everyone talks about!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: VP Media -->
+        <div class="slide" data-slide="5">
+            <div class="department-slide">
+                <div class="dept-icon">📱</div>
+                <h2 class="dept-title">VP Media</h2>
+                <p class="dept-tagline">"The Wizards Behind Our Viral Posts!"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Managing social media presence</li>
+                            <li>Creating promotional content and graphics</li>
+                            <li>Producing event teasers and recaps</li>
+                            <li>Photography and videography coverage</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🔥</span>
+                            <span>Grew Instagram following by 200%</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎬</span>
+                            <span>Produced 30+ viral event videos</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">✨</span>
+                            <span>Achieved 50K+ total social reach</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> The media team once created a meme that went viral campus-wide in under 2 hours!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: VP Organisation -->
+        <div class="slide" data-slide="6">
+            <div class="department-slide">
+                <div class="dept-icon">📋</div>
+                <h2 class="dept-title">VP Organisation</h2>
+                <p class="dept-tagline">"Masters of Logistics & Planning"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Planning and executing club events</li>
+                            <li>Managing logistics and resources</li>
+                            <li>Coordinating with venues and vendors</li>
+                            <li>Creating event timelines and schedules</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🎪</span>
+                            <span>Organized 25+ flawless events</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">⏰</span>
+                            <span>100% on-time event delivery</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">💰</span>
+                            <span>Reduced event costs by 20%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> The org team has a secret checklist with 100+ items for every major event!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: VP Development -->
+        <div class="slide" data-slide="7">
+            <div class="department-slide">
+                <div class="dept-icon">💻</div>
+                <h2 class="dept-title">VP Development</h2>
+                <p class="dept-tagline">"Building the Future, One Line at a Time"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Developing club website and applications</li>
+                            <li>Managing technical infrastructure</li>
+                            <li>Organizing coding workshops and hackathons</li>
+                            <li>Providing tech support for events</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🌐</span>
+                            <span>Launched new club website with 10K+ visits</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🔧</span>
+                            <span>Built 5 custom tools for club operations</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">👨‍💻</span>
+                            <span>Hosted 8 technical workshops</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> The dev team runs on coffee and debugging memes - they've fixed bugs at 3 AM more times than they can count!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: VP Sponsor -->
+        <div class="slide" data-slide="8">
+            <div class="department-slide">
+                <div class="dept-icon">🤝</div>
+                <h2 class="dept-title">VP Sponsor</h2>
+                <p class="dept-tagline">"Connecting Opportunities, Securing Success"</p>
+                
+                <div class="dept-content">
+                    <div class="responsibilities">
+                        <h3>Key Responsibilities</h3>
+                        <ul>
+                            <li>Securing sponsorships and partnerships</li>
+                            <li>Managing sponsor relationships</li>
+                            <li>Creating sponsorship proposals</li>
+                            <li>Ensuring sponsor deliverables are met</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="achievements">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">💼</span>
+                            <span>Secured $15K+ in sponsorships</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">🏢</span>
+                            <span>Partnered with 10+ companies</span>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-icon">📈</span>
+                            <span>Increased funding by 60% YoY</span>
+                        </div>
+                    </div>
+                    
+                    <div class="fun-fact">
+                        <strong>Fun Fact:</strong> The sponsor team once closed a major deal during a casual coffee chat - networking magic!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Interactive Timeline -->
+        <div class="slide" data-slide="9">
+            <div class="timeline-slide">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">A Year of Growth and Achievement</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>September 2024</h3>
+                            <p>Club founded with 50 members</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>November 2024</h3>
+                            <p>First major event - 200+ attendees</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>February 2025</h3>
+                            <p>Reached 150 active members</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>May 2025</h3>
+                            <p>Secured first major sponsor</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>September 2025</h3>
+                            <p>Expanded to 7 departments</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>November 2025</h3>
+                            <p>200+ members and counting!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Interactive Quiz -->
+        <div class="slide" data-slide="10">
+            <div class="quiz-slide">
+                <h2 class="section-title">Test Your Knowledge!</h2>
+                <p class="section-subtitle">Can you match the department to its role?</p>
+                
+                <div class="quiz-container">
+                    <div class="quiz-question" id="quiz-question">
+                        <p class="question-text">Which department is responsible for managing social media and creating viral content?</p>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="checkAnswer(this, false)">VP Organisation</button>
+                            <button class="quiz-option" onclick="checkAnswer(this, true)">VP Media</button>
+                            <button class="quiz-option" onclick="checkAnswer(this, false)">VP Development</button>
+                            <button class="quiz-option" onclick="checkAnswer(this, false)">HR</button>
+                        </div>
+                        <div class="quiz-feedback" id="quiz-feedback"></div>
+                    </div>
+                </div>
+                
+                <div class="quiz-score">
+                    <p>Score: <span id="score">0</span> / 1</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Team Collage -->
+        <div class="slide" data-slide="11">
+            <div class="team-slide">
+                <h2 class="section-title">Meet Our Amazing Team</h2>
+                <p class="section-subtitle">The faces behind the success</p>
+                
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">👑</div>
+                        <h3>President</h3>
+                        <p>Visionary Leader</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">⚡</div>
+                        <h3>Vice President</h3>
+                        <p>Operations Expert</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">👥</div>
+                        <h3>HR Team</h3>
+                        <p>People Champions</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">📱</div>
+                        <h3>Media Team</h3>
+                        <p>Content Creators</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">📋</div>
+                        <h3>Organisation Team</h3>
+                        <p>Event Planners</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">💻</div>
+                        <h3>Development Team</h3>
+                        <p>Tech Wizards</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">🤝</div>
+                        <h3>Sponsor Team</h3>
+                        <p>Partnership Pros</p>
+                    </div>
+                </div>
+                
+                <div class="team-message">
+                    <p>"Together, we're not just a club - we're a family building something extraordinary!"</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Call to Action -->
+        <div class="slide" data-slide="12">
+            <div class="cta-slide">
+                <div class="cta-icon">🌟</div>
+                <h2 class="cta-title">Join Our Journey!</h2>
+                <p class="cta-subtitle">Be part of something amazing</p>
+                
+                <div class="cta-content">
+                    <div class="cta-box">
+                        <h3>Why Join Us?</h3>
+                        <ul>
+                            <li>🚀 Work on exciting projects</li>
+                            <li>🤝 Network with like-minded peers</li>
+                            <li>📈 Develop valuable skills</li>
+                            <li>🎉 Have fun while making an impact</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cta-departments">
+                        <h3>Choose Your Department</h3>
+                        <div class="dept-buttons">
+                            <button class="dept-btn">President Team</button>
+                            <button class="dept-btn">HR</button>
+                            <button class="dept-btn">Media</button>
+                            <button class="dept-btn">Organisation</button>
+                            <button class="dept-btn">Development</button>
+                            <button class="dept-btn">Sponsorship</button>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p>📧 Email: club@university.edu</p>
+                        <p>📱 Instagram: @ourclub</p>
+                        <p>🌐 Website: www.ourclub.com</p>
+                    </div>
+                </div>
+                
+                <div class="thank-you">
+                    <h2>Thank You! 🎉</h2>
+                    <p>We can't wait to see you at our next event!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
